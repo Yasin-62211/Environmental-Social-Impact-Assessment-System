@@ -1,3 +1,10 @@
+
+<p align="center">
+  <img src="./00000.png" 
+       alt="Environmental Waste Management System"
+       width="100%">
+</p>
+
 # 🌍 Environmental & Social Impact Assessment (ESIA) Management System
 
 ### A Java-Based Environmental and Social Impact Assessment Project
